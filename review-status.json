@@ -1,7 +1,7 @@
 {
-  "observed_at": "2027-01-01T16:39:42.382535+00:00",
-  "run_id": "53167276716",
-  "run_url": "https://github.com/siagerskov/pubimport/actions/runs/53167276716",
+  "observed_at": "2027-01-01T22:41:02.342995+00:00",
+  "run_id": "53210844841",
+  "run_url": "https://github.com/siagerskov/pubimport/actions/runs/53210844841",
   "result": "success",
   "event": "schedule",
   "mode": "apply",
